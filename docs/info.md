@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Supplies NAND and AND from the same imputs
+Outputs NAND and AND from the same inputs
 
 ## How to test
 
